@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "S",
+    "C",
+    "S"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:end_stone_brick_slab"
+    },
+    "C": {
+      "item": "minecraft:dragon_head"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pockettools:pocket_end_portal"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "S",
+    "C",
+    "S"
+  ],
+  "key": {
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "C": {
+      "item": "minecraft:armor_stand"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "pockettools:pocket_armor_stand"
+  }
+}
